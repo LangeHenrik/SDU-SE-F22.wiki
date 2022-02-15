@@ -1,12 +1,12 @@
-Logbog Group 3.3
+# Logbog Group 3.3
 
 ***
 
-Uge 7 (15/02/2022)
-Projektarbejde
-Sted: Ø5-616a-2
-Tidspunkt: 10:00 til 16:00
-Dagsorden:
+## Uge 7 (15/02/2022)
+## Projektarbejde
+### Sted: Ø5-616a-2
+### Tidspunkt: 10:00 til 16:00
+### Dagsorden:
 * Gruppeaftale
 * Vejlederaftale
 * Alle folk ind i GitHub repository
@@ -16,16 +16,16 @@ Dagsorden:
 * Sæt os ind i case
 * Bestem product owner og scrum-master
 * Henrik og semesterkoordinator skal inviteres til vores Jira 
-Tilstede: Alle (Benjamin virtuelt)
-Referat: 
+### Tilstede: Alle (Benjamin virtuelt)
+### Referat: 
 
-Vejledermøde
-Sted: Virtuelt
-Tidspunkt: 09:00-09:55
-Dagsorden:
+## Vejledermøde
+### Sted: Virtuelt
+### Tidspunkt: 09:00-09:55
+### Dagsorden:
 
-Tilstede: Alle undtagen Peter
-Referat:
+### Tilstede: Alle undtagen Peter
+### Referat:
 To-Do liste ifølge Henrik:
 * Gruppeaftale
 * Vejlederaftale
@@ -47,18 +47,18 @@ To-Do liste ifølge Henrik:
 
 
 
-Skabelon
-Uge X (<dato>)
-Projektarbejde
-Sted: Ø5-616a-2
-Tidspunkt: 
-Dagsorden:
-Tilstede: 
-Referat: 
+# Skabelon
+## Uge X (<dato>)
+## Projektarbejde
+### Sted: Ø5-616a-2
+### Tidspunkt: 
+### Dagsorden:
+### Tilstede: 
+### Referat: 
 
-Vejledermøde
-Sted: Ø5-616a-2
-Tidspunkt:
-Dagsorden:
-Tilstede:
-Referat: 
+## Vejledermøde
+### Sted: Ø5-616a-2
+### Tidspunkt:
+### Dagsorden:
+### Tilstede:
+### Referat: 
