@@ -57,6 +57,10 @@ To-Do liste ifølge Henrik:
 ### Sted: Ø5-616a-2
 ### Tidspunkt:
 ### Dagsorden:
+* Planning poker
+* Fælles database
+* Confluence: "Confluence templates will be used to produce the required reports."
+* Roadmap
 ### Tilstede:
 ### Referat: 
 
