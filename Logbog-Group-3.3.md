@@ -44,8 +44,23 @@ To-Do liste ifølge Henrik:
 
 ***
 
+## Uge 8 (<dato>)
+## Projektarbejde
+### Sted: Ø5-616a-2
+### Tidspunkt: 
+### Dagsorden:
+* Diplomatisk mission med 2.x database gruppe
+### Tilstede: 
+### Referat: 
 
+## Vejledermøde
+### Sted: Ø5-616a-2
+### Tidspunkt:
+### Dagsorden:
+### Tilstede:
+### Referat: 
 
+***
 
 # Skabelon
 ## Uge X (<dato>)
@@ -62,3 +77,6 @@ To-Do liste ifølge Henrik:
 ### Dagsorden:
 ### Tilstede:
 ### Referat: 
+
+***
+
