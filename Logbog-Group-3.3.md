@@ -44,23 +44,22 @@ To-Do liste ifølge Henrik:
 
 ***
 
-## Uge 8 (<dato>)
+## Uge 8 (22/02/2022)
 ## Projektarbejde
 ### Sted: Ø5-616a-2
-### Tidspunkt: 
+### Tidspunkt: 10:00
 ### Dagsorden:
-* Diplomatisk mission med 2.x database gruppe
-### Tilstede: 
+* Lave opgaver for dagen og tildel dem
+### Tilstede: Alle undtagen Kundayi
 ### Referat: 
 
 ## Vejledermøde
 ### Sted: Ø5-616a-2
 ### Tidspunkt:
 ### Dagsorden:
-* Planning poker
-* Fælles database
 * Confluence: "Confluence templates will be used to produce the required reports."
-* Roadmap
+* User stories
+* Logbog
 ### Tilstede:
 ### Referat: 
 
